@@ -21,9 +21,13 @@ user whether the last attempt to water was a success or a failure.
 
 ### Operating Procedures
 • Supply power to micro-controller.
+
 • Connect the pump tube to the cup and make sure sensor is in place
+
 • Press water button
+
 • Wait for pumping sequence to finish
+
 • Take cup and pour water on plan
 
 ### Known Limitations
