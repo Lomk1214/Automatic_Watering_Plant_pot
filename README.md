@@ -5,21 +5,11 @@
 [Technical Analysis Video](https://youtu.be/DWOrNa20G5o)
 
 ### Specifications
-When the code is first loaded, a blue LED, representing idle mode, turns on along with
-the I2C screen saying that our status is good. The code then waits for the water button,
-interrupt, to be pressed.   
+When the code is first loaded, a blue LED, representing idle mode, turns on along with the I2C screen saying that our status is good. The code then waits for the water button, interrupt, to be pressed.   
 
-When pressed, it moves into the pump sequence function in the code, which turns the 
-Yellow LED on, reads ”Filling” on LCD, and activates the submerged water pump through 
-a transistor connecting it to ground. The pump pushes water via a tube to a cup with 
-water level sensor taped inside. Once the water reaches the specified height, the 
-sensor talks back to the system to tell it to deactivate the pump.  
+When pressed, it moves into the pump sequence function in the code, which turns the Yellow LED on, reads ”Filling” on LCD, and activates the submerged water pump through a transistor connecting it to ground. The pump pushes water via a tube to a cup with water level sensor taped inside. Once the water reaches the specified height, the sensor talks back to the system to tell it to deactivate the pump.  
 
-If the right amount of water is reached, a filling complete message is shown along with
-the green LED activating. If not enough water is sent through, the micro-controller sends
-an error message and flashes a red light. Both the success and error messages last for about
-5 seconds before the system returns to idle mode, while maintaining a message that tells the
-user whether the last attempt to water was a success or a failure.
+If the right amount of water is reached, a filling complete message is shown along with the green LED activating. If  not enough water is sent through, the micro-controller sends an error message and flashes a red light. Both the success and error messages last for about 5 seconds before the system returns to idle mode, while maintaining a message that tells the user whether the last attempt to water was a success or a failure.
 
 ### Operating Procedures
 • Supply power to micro-controller  
