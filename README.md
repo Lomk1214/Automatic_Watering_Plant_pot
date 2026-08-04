@@ -20,15 +20,15 @@ an error message and flashes a red light. Both the success and error messages la
 user whether the last attempt to water was a success or a failure.
 
 ### Operating Procedures
-• Supply power to micro-controller.
+• Supply power to micro-controller  
 
-• Connect the pump tube to the cup and make sure sensor is in place
+• Connect the pump tube to the cup and make sure sensor is in place  
 
-• Press water button
+• Press water button  
 
-• Wait for pumping sequence to finish
+• Wait for pumping sequence to finish  
 
-• Take cup and pour water on plan
+• Take cup and pour water on plan  
 
 ### Known Limitations
 • A timing sequence is not yet created, so no self watering is available yet
