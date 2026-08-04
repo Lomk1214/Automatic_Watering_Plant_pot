@@ -31,16 +31,23 @@ user whether the last attempt to water was a success or a failure.
 • Take cup and pour water on plan  
 
 ### Known Limitations
-• A timing sequence is not yet created, so no self watering is available yet
-• Water has to be manually added, there is no self pour yet.
+• A timing sequence is not yet created, so no self watering is available yet  
+
+• Water has to be manually added, there is no self pour yet.  
+
 • Code is not set up to hold different values for different kinds of plants
 
 ### Parts List
-• NUCLEO L476RG
-• 4 - 330k Resistors
-• 1 - 1k Resistor
-• Submersible 3V DC Water Pump
-• WWZMDiB water level sensor
+• NUCLEO L476RG  
+
+• 4 - 330k Resistors  
+
+• 1 - 1k Resistor  
+
+• Submersible 3V DC Water Pump  
+
+• WWZMDiB water level sensor  
+
 • PN2222 transistor
 
 ### Schematic
